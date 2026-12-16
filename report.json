@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T23:47:39",
+ "generated": "2026-12-16T20:37:53",
  "games": 500,
  "total_games": 500,
  "username": "ruzgar_tr",
@@ -7,80 +7,80 @@
  "main_time_control": "600",
  "main_time_class": "rapid",
  "results": {
-  "white": {
-   "loss": 120,
-   "win": 128,
-   "draw": 4
+  "black": {
+   "loss": 106,
+   "win": 137,
+   "draw": 5
   },
   "all": {
-   "loss": 225,
-   "win": 267,
-   "draw": 8
+   "loss": 228,
+   "win": 263,
+   "draw": 9
   },
-  "black": {
-   "win": 139,
-   "loss": 105,
+  "white": {
+   "loss": 122,
+   "win": 126,
    "draw": 4
   }
  },
  "avg_accuracy": 86.1,
  "per_game": {
-  "inaccuracy": 1.58,
+  "inaccuracy": 1.6,
   "mistake": 0.69,
-  "blunder": 0.95
+  "blunder": 0.97
  },
  "missed_per_game": 0.49,
  "phases": {
   "opening": {
-   "moves": 5662,
-   "accuracy": 87.1,
+   "moves": 5667,
+   "accuracy": 87.2,
    "blunder_rate": 2.3,
    "mistake_rate": 2.5,
-   "share_of_blunders": 27.8
+   "share_of_blunders": 27.3
   },
   "middlegame": {
-   "moves": 4714,
-   "accuracy": 84.6,
-   "blunder_rate": 5.5,
+   "moves": 4728,
+   "accuracy": 84.5,
+   "blunder_rate": 5.6,
    "mistake_rate": 3.4,
-   "share_of_blunders": 55.1
+   "share_of_blunders": 54.8
   },
   "endgame": {
-   "moves": 2643,
-   "accuracy": 92.1,
-   "blunder_rate": 3.1,
+   "moves": 2751,
+   "accuracy": 92.0,
+   "blunder_rate": 3.2,
    "mistake_rate": 1.7,
-   "share_of_blunders": 17.1
+   "share_of_blunders": 18.0
   }
  },
  "clock_buckets": [
   {
    "bucket": "<30 sn",
-   "moves": 356,
-   "accuracy": 87.6,
-   "blunder_rate": 7.6
+   "moves": 373,
+   "accuracy": 88.1,
+   "blunder_rate": 7.2
   },
   {
    "bucket": "30 sn-1 dk",
-   "moves": 618,
-   "accuracy": 85.7,
-   "blunder_rate": 5.3
+   "moves": 634,
+   "accuracy": 85.8,
+   "blunder_rate": 5.5
   },
   {
    "bucket": "1 dk-3 dk",
-   "moves": 767,
-   "accuracy": 89.4,
-   "blunder_rate": 4.8
+   "moves": 773,
+   "accuracy": 89.1,
+   "blunder_rate": 5.3
   },
   {
    "bucket": "3 dk-6 dk",
-   "moves": 2128,
-   "accuracy": 88.0,
-   "blunder_rate": 4.8
+   "moves": 2156,
+   "accuracy": 87.9,
+   "blunder_rate": 4.9
   },
   {
    "bucket": "6 dk+",
-   "moves": 9150,
+   "moves": 9210,
    "accuracy": 86.9,
    "blunder_rate": 3.0
   }
@@ -88,51 +88,51 @@
  "think_time": [
   {
    "bucket": "<3 sn",
-   "moves": 2514,
-   "blunder_rate": 3.3,
+   "moves": 2565,
+   "blunder_rate": 3.4,
    "mistake_rate": 1.5
   },
   {
    "bucket": "3 sn-10 sn",
-   "moves": 2300,
+   "moves": 2326,
    "blunder_rate": 3.9,
-   "mistake_rate": 2.5
+   "mistake_rate": 2.4
   },
   {
    "bucket": "10 sn-30 sn",
-   "moves": 1973,
-   "blunder_rate": 6.0,
+   "moves": 2004,
+   "blunder_rate": 6.1,
    "mistake_rate": 3.3
   },
   {
    "bucket": "30 sn-1 dk",
-   "moves": 506,
-   "blunder_rate": 8.7,
+   "moves": 518,
+   "blunder_rate": 8.9,
    "mistake_rate": 7.3
   },
   {
    "bucket": "1 dk+",
-   "moves": 64,
-   "blunder_rate": 9.4,
-   "mistake_rate": 10.9
+   "moves": 66,
+   "blunder_rate": 10.6,
+   "mistake_rate": 10.6
   }
  ],
  "timeout_losses": 4,
  "conversion": {
-  "winning_games": 318,
-  "won": 253,
-  "drawn": 8,
-  "lost": 57,
+  "winning_games": 319,
+  "won": 250,
+  "drawn": 9,
+  "lost": 60,
   "lost_on_time": 2,
-  "rate": 79.6
+  "rate": 78.4
  },
  "comeback": {
-  "losing_games": 257,
-  "saved": 80,
-  "rate": 31.1
+  "losing_games": 259,
+  "saved": 79,
+  "rate": 30.5
  },
  "loss_reasons": {
-  "terk": 173,
+  "terk": 176,
   "bırakma": 25,
   "mat": 18,
   "aborted": 5,
@@ -152,7 +152,7 @@
   {
    "bucket": "±100",
    "games": 472,
-   "score": 53.6
+   "score": 52.9
   },
   {
    "bucket": "100-200 güçlü",
@@ -169,12 +169,12 @@
   {
    "color": "black",
    "opening": "Sicilian Defense",
-   "games": 117,
-   "score": 54.7,
+   "games": 119,
+   "score": 54.2,
    "win": 63,
-   "loss": 52,
-   "accuracy": 87.5,
-   "opening_blunders_per_game": 0.61
+   "loss": 53,
+   "accuracy": 87.4,
+   "opening_blunders_per_game": 0.6
   },
   {
    "color": "white",
@@ -185,16 +185,6 @@
    "loss": 19,
    "accuracy": 86.0,
    "opening_blunders_per_game": 0.41
-  },
-  {
-   "color": "white",
-   "opening": "English Opening",
-   "games": 27,
-   "score": 37.0,
-   "win": 10,
-   "loss": 17,
-   "accuracy": 83.3,
-   "opening_blunders_per_game": 0.3
   },
   {
    "color": "black",
@@ -208,23 +198,33 @@
   },
   {
    "color": "white",
+   "opening": "English Opening",
+   "games": 25,
+   "score": 36.0,
+   "win": 9,
+   "loss": 16,
+   "accuracy": 83.6,
+   "opening_blunders_per_game": 0.28
+  },
+  {
+   "color": "white",
    "opening": "Scandinavian Defense",
-   "games": 20,
-   "score": 57.5,
+   "games": 21,
+   "score": 54.8,
    "win": 11,
-   "loss": 8,
-   "accuracy": 88.9,
-   "opening_blunders_per_game": 0.6
+   "loss": 9,
+   "accuracy": 88.5,
+   "opening_blunders_per_game": 0.57
   },
   {
    "color": "black",
    "opening": "Closed Sicilian Defense",
-   "games": 19,
-   "score": 73.7,
+   "games": 20,
+   "score": 70.0,
    "win": 14,
-   "loss": 5,
-   "accuracy": 83.6,
-   "opening_blunders_per_game": 0.89
+   "loss": 6,
+   "accuracy": 83.9,
+   "opening_blunders_per_game": 0.85
   },
   {
    "color": "white",
@@ -249,12 +249,12 @@
   {
    "color": "white",
    "opening": "Giuoco Piano Game",
-   "games": 12,
-   "score": 66.7,
+   "games": 13,
+   "score": 61.5,
    "win": 8,
-   "loss": 4,
-   "accuracy": 85.2,
-   "opening_blunders_per_game": 0.83
+   "loss": 5,
+   "accuracy": 85.0,
+   "opening_blunders_per_game": 0.92
   },
   {
    "color": "white",
@@ -300,11 +300,11 @@
  "monthly": [
   {
    "month": "2026-03",
-   "games": 33,
+   "games": 25,
    "rating_end": 756,
-   "accuracy": 83.7,
-   "score": 48.5,
-   "blunders_per_game": 1.06
+   "accuracy": 82.3,
+   "score": 40.0,
+   "blunders_per_game": 1.2
   },
   {
    "month": "2026-04",
@@ -372,11 +372,11 @@
   },
   {
    "month": "2026-12",
-   "games": 64,
-   "rating_end": 1051,
-   "accuracy": 88.5,
-   "score": 58.6,
-   "blunders_per_game": 0.89
+   "games": 72,
+   "rating_end": 1027,
+   "accuracy": 88.4,
+   "score": 55.6,
+   "blunders_per_game": 1.0
   }
  ],
  "worst_blunders": [
@@ -895,18 +895,18 @@
   {
    "motif": "hanging",
    "name": "Taş bıraktı",
-   "count": 136,
-   "per_100": 27.2,
-   "in_lost_games": 77,
-   "cost": 6621
+   "count": 138,
+   "per_100": 27.6,
+   "in_lost_games": 80,
+   "cost": 6768
   },
   {
    "motif": "wasted_advantage",
    "name": "Üstün pozisyonda gevşedi",
-   "count": 149,
-   "per_100": 29.8,
-   "in_lost_games": 48,
-   "cost": 5181
+   "count": 158,
+   "per_100": 31.6,
+   "in_lost_games": 50,
+   "cost": 5464
   },
   {
    "motif": "unpunished",
@@ -914,23 +914,23 @@
    "count": 126,
    "per_100": 25.2,
    "in_lost_games": 40,
-   "cost": 4391
+   "cost": 4405
   },
   {
    "motif": "allowed_tactic",
    "name": "Rakibin tehdidini / kombinezonunu görmedi",
-   "count": 111,
-   "per_100": 22.2,
+   "count": 112,
+   "per_100": 22.4,
    "in_lost_games": 60,
-   "cost": 4301
+   "cost": 4310
   },
   {
    "motif": "positional",
    "name": "Pozisyonel / uzun vadeli hata",
-   "count": 132,
-   "per_100": 26.4,
-   "in_lost_games": 58,
-   "cost": 3231
+   "count": 131,
+   "per_100": 26.2,
+   "in_lost_games": 59,
+   "cost": 3218
   },
   {
    "motif": "allowed_fork",
@@ -938,7 +938,7 @@
    "count": 57,
    "per_100": 11.4,
    "in_lost_games": 29,
-   "cost": 2262
+   "cost": 2239
   },
   {
    "motif": "allowed_mate",
@@ -967,10 +967,10 @@
   {
    "motif": "missed_mate",
    "name": "Matı kaçırdı",
-   "count": 12,
-   "per_100": 2.4,
-   "in_lost_games": 4,
-   "cost": 720
+   "count": 13,
+   "per_100": 2.6,
+   "in_lost_games": 5,
+   "cost": 767
   },
   {
    "motif": "allowed_pin",
@@ -1227,14 +1227,14 @@
  "progress": {
   "time_control": "600",
   "recent_days": 14,
-  "recent_label": "30 Kas – 13 Ara",
-  "recent_games": 61,
-  "base_games": 409,
+  "recent_label": "3 Ara – 16 Ara",
+  "recent_games": 59,
+  "base_games": 413,
   "enough": true,
   "rating": {
-   "before": 1016,
-   "now": 1051,
-   "base_start": 737
+   "before": 1040,
+   "now": 1027,
+   "base_start": 769
   },
   "metrics": [
    {
@@ -1252,8 +1252,8 @@
     "unit": "",
     "better": "lower",
     "base": 0.92,
-    "recent": 0.85,
-    "trend": "better"
+    "recent": 0.97,
+    "trend": "same"
    },
    {
     "key": "hanging_100",
@@ -1261,28 +1261,28 @@
     "unit": "",
     "better": "lower",
     "base": 24.7,
-    "recent": 19.7,
-    "trend": "better"
+    "recent": 23.7,
+    "trend": "same"
    },
    {
     "key": "unpunished_100",
     "name": "Rakibin hatasını cezalandırmama (100 oyunda)",
     "unit": "",
     "better": "lower",
-    "base": 29.1,
-    "recent": 29.5,
-    "trend": "same"
+    "base": 28.8,
+    "recent": 32.2,
+    "trend": "worse"
    },
    {
     "key": "conversion",
     "name": "Kazanılmış oyunu çevirme",
     "unit": "%",
     "better": "higher",
-    "base": 80.2,
-    "recent": 73.8,
+    "base": 80.1,
+    "recent": 65.9,
     "trend": "worse",
-    "base_n": 257,
-    "recent_n": 42
+    "base_n": 261,
+    "recent_n": 41
    },
    {
     "key": "score",
@@ -1290,8 +1290,8 @@
     "unit": "%",
     "better": "higher",
     "base": 53.9,
-    "recent": 54.1,
-    "trend": "same"
+    "recent": 50.0,
+    "trend": "worse"
    },
    {
     "key": "timeout_100",
@@ -1308,7 +1308,7 @@
     "unit": "sn",
     "better": null,
     "base": 13.2,
-    "recent": 12.9,
+    "recent": 13.0,
     "trend": null
    },
    {
@@ -1316,7 +1316,7 @@
     "name": "Oyun sonunda kalan süre (medyan)",
     "unit": "sn",
     "better": null,
-    "base": 377,
+    "base": 373,
     "recent": 371,
     "trend": null
    }
@@ -1335,12 +1335,12 @@
    },
    {
     "week": "2026-W13",
-    "games": 16,
-    "accuracy": 85.8,
-    "blunders_pg": 0.81,
-    "hanging_100": 18.8,
-    "unpunished_100": 31.2,
-    "score": 56.2,
+    "games": 10,
+    "accuracy": 84.1,
+    "blunders_pg": 1.0,
+    "hanging_100": 20.0,
+    "unpunished_100": 40.0,
+    "score": 50.0,
     "timeout_100": 0.0,
     "rating_end": 763
    },
@@ -1640,6 +1640,17 @@
     "score": 55.6,
     "timeout_100": 0.0,
     "rating_end": 1051
+   },
+   {
+    "week": "2026-W51",
+    "games": 8,
+    "accuracy": 87.1,
+    "blunders_pg": 1.88,
+    "hanging_100": 50.0,
+    "unpunished_100": 25.0,
+    "score": 31.2,
+    "timeout_100": 0.0,
+    "rating_end": 1027
    }
   ]
  },
@@ -1649,15 +1660,15 @@
     "motif": "hanging",
     "title": "Taş güvenliği",
     "tip": "Her hamleden önce iki soru: 'Hangi taşım korumasız?' ve 'Rakibin son hamlesi neye saldırıyor?'",
-    "count": 136,
-    "per_100": 27.2
+    "count": 138,
+    "per_100": 27.6
    },
    {
     "motif": "wasted_advantage",
     "title": "Kazanılmış oyunu bitirme",
     "tip": "Üstün olduğunda acele etme: önce rakibin karşı şansını kes, sonra taş değişerek sadeleştir.",
-    "count": 149,
-    "per_100": 29.8
+    "count": 158,
+    "per_100": 31.6
    },
    {
     "motif": "unpunished",
@@ -1671,12 +1682,12 @@
    {
     "color": "white",
     "opening": "English Opening",
-    "games": 27,
-    "score": 37.0,
-    "win": 10,
-    "loss": 17,
-    "accuracy": 83.3,
-    "opening_blunders_per_game": 0.3
+    "games": 25,
+    "score": 36.0,
+    "win": 9,
+    "loss": 16,
+    "accuracy": 83.6,
+    "opening_blunders_per_game": 0.28
    }
   ],
   "days": [
